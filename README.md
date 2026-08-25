@@ -1,8 +1,6 @@
 
 Housing Market Trends: An Analysis of Sale Prices and Features Using Tableau
 
-Housing Market Trends: An Analysis of Sale Price and Features Using Tableau
-
 https://public.tableau.com/app/profile/varshitha.parasa/viz/VisualizingHousingMarketTrendsAnAnalysisofSalePricesandFeaturesusingTableau_17875820173400/Dashboard1?publish=yes
 
 Interactive Tableau Dashboard
